@@ -133,22 +133,22 @@ console.log("Merge Two Sorted Arrays into One Sorted Array:", output6);
 
 
 
-// // 07. Find the Median of an Unsorted Array
+// 07. Find the Median of an Unsorted Array
 
-// function findMedian(nums) {
-//     nums.sort((a, b) => a - b);
+function findMedian(nums) {
+    nums.sort((a, b) => a - b);
 
-//     let middle = Math.floor(nums.length / 2);
+    let middle = Math.floor(nums.length / 2);
 
-//     if (nums.length % 2 !== 0) {
-//         return nums[middle];
-//     } else {
-//         return (nums[middle - 1] + nums[middle]) / 2;
-//     }
-// }
+    if (nums.length % 2 !== 0) {
+        return nums[middle];
+    } else {
+        return (nums[middle - 1] + nums[middle]) / 2;
+    }
+}
 
-// const output7 = findMedian([7, 1, 3, 4, 9])
-// console.log("The Median of an Unsorted Array:", output7); 
+const output7 = findMedian([7, 1, 3, 4, 9])
+console.log("The Median of an Unsorted Array:", output7); 
 
 
 
