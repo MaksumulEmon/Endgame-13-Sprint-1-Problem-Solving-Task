@@ -2,17 +2,8 @@
 
 function isLeapYear(year) {
     return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
-    if (year % 400 === 0) {
-        return true;
-    } else if (year % 100 === 0) {
-        return false;
-    } else if (year % 4 === 0) {
-        return true;
-    } else {
-        return false;
-    }
+
 }
 
-// console.log(year)
-let output = isLeapYear(1900);
+let output = isLeapYear(2000);
 console.log(output);
