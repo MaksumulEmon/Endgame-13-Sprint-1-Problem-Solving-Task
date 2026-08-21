@@ -152,28 +152,28 @@ console.log("The Median of an Unsorted Array:", output7);
 
 
 
-// // 08. Find the Second Largest Number in an Array
+// 08. Find the Second Largest Number in an Array
 
-// function findSecondLargest(nums) {
-//     let largest = -Infinity;
-//     let secondLargest = -Infinity;
+function findSecondLargest(nums) {
+    let largest = -Infinity;
+    let secondLargest = -Infinity;
 
-//     for (let num of nums) {
-//         if (num > largest) {
-//             secondLargest = largest;
-//             largest = num;
-//         } else if (num > secondLargest && num !== largest) {
-//             secondLargest = num;
-//         }
-//     }
-//     if (secondLargest === -Infinity) {
-//         return null;
-//     }
-//     return secondLargest;
-// }
+    for (let num of nums) {
+        if (num > largest) {
+            secondLargest = largest;
+            largest = num;
+        } else if (num > secondLargest && num !== largest) {
+            secondLargest = num;
+        }
+    }
+    if (secondLargest === -Infinity) {
+        return null;
+    }
+    return secondLargest;
+}
 
-// const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
-// console.log("The Second Largest Number in an Array:", output8); 
+const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
+console.log("The Second Largest Number in an Array:", output8); 
 
 
 // // 09. Find Most Frequent Element (Mode) in an Array
