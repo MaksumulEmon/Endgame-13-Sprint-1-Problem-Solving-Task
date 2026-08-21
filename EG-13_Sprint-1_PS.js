@@ -36,8 +36,6 @@ console.log("Generate Fibonacci:", output2);
 
 
 
-
-
 // 03. Calculate the Greatest Common Divisor (GCD)
 
 function findGCD(a, b) {
@@ -80,26 +78,26 @@ console.log("The Least Common Multiple (LCM):", output4);
 
 
 
-// // 05. Check if a Number is Prime
+// 05. Check if a Number is Prime
 
-// function isPrime(num) {
-//     if (num < 2) {
-//         return false;
-//     }
-//     for (let i = 2; i < num; i++) {
-//         if (num % i === 0) {
-//             return false;
-//         }
-//     }
-//     return true;
-// }
+function isPrime(num) {
+    if (num < 2) {
+        return false;
+    }
+    for (let i = 2; i < num; i++) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
 
-// const output5 = isPrime(29);
-// console.log("Prime Number:", output5); 
+const output5 = isPrime(29);
+console.log("Prime Number:", output5); 
 
 
 
-// // 06. Merge Two Sorted Arrays into One Sorted Array
+// // // 06. Merge Two Sorted Arrays into One Sorted Array
 
 // function mergeSortedArrays(arr1, arr2) {
 //     const merged = [];
@@ -150,5 +148,71 @@ console.log("The Least Common Multiple (LCM):", output4);
 // }
 
 // const output7 = findMedian([7, 1, 3, 4, 9])
-// console.log(output7); 
+// console.log("The Median of an Unsorted Array:", output7); 
 
+
+
+// // 08. Find the Second Largest Number in an Array
+
+// function findSecondLargest(nums) {
+//     let largest = -Infinity;
+//     let secondLargest = -Infinity;
+
+//     for (let num of nums) {
+//         if (num > largest) {
+//             secondLargest = largest;
+//             largest = num;
+//         } else if (num > secondLargest && num !== largest) {
+//             secondLargest = num;
+//         }
+//     }
+//     if (secondLargest === -Infinity) {
+//         return null;
+//     }
+//     return secondLargest;
+// }
+
+// const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
+// console.log("The Second Largest Number in an Array:", output8); 
+
+
+// // 09. Find Most Frequent Element (Mode) in an Array
+
+// function findMode(arr) {
+//     let frequency = {};
+//     let maxCount = 0;
+//     let mode = null;
+
+//     for (let element of arr) {
+//         if (frequency[element]) {
+//             frequency[element]++;
+//         } else {
+//             frequency[element] = 1;
+//         }
+
+//         if (frequency[element] > maxCount) {
+//             maxCount = frequency[element];
+//             mode = element;
+//         }
+//     }
+
+//     return mode;
+// }
+
+// const output9 = findMode([1, 3, 3, 2, 1, 3, 4])
+// console.log("Most Frequent Element (Mode) in an Array:", output9); 
+
+
+
+// // 10. Natural Sorting of Strings with Embedded Numbers
+
+// function naturalSort(arr) {
+//     return arr.sort((a, b) => {
+//         return a.localeCompare(b, undefined, {
+//             numeric: true
+//         });
+//     });
+// }
+
+// const output10 = naturalSort([ "file10.txt","file2.txt","file1.txt"])
+// console.log("Natural Sorting of Strings with Embedded Numbers:", output10);
