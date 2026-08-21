@@ -204,15 +204,15 @@ console.log("Most Frequent Element (Mode) in an Array:", output9);
 
 
 
-// // 10. Natural Sorting of Strings with Embedded Numbers
+// 10. Natural Sorting of Strings with Embedded Numbers
 
-// function naturalSort(arr) {
-//     return arr.sort((a, b) => {
-//         return a.localeCompare(b, undefined, {
-//             numeric: true
-//         });
-//     });
-// }
+function naturalSort(arr) {
+    return arr.sort((a, b) => {
+        return a.localeCompare(b, undefined, {
+            numeric: true
+        });
+    });
+}
 
-// const output10 = naturalSort([ "file10.txt","file2.txt","file1.txt"])
-// console.log("Natural Sorting of Strings with Embedded Numbers:", output10);
+const output10 = naturalSort([ "file10.txt","file2.txt","file1.txt"])
+console.log("Natural Sorting of Strings with Embedded Numbers:", output10);
