@@ -176,31 +176,31 @@ const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
 console.log("The Second Largest Number in an Array:", output8); 
 
 
-// // 09. Find Most Frequent Element (Mode) in an Array
+// 09. Find Most Frequent Element (Mode) in an Array
 
-// function findMode(arr) {
-//     let frequency = {};
-//     let maxCount = 0;
-//     let mode = null;
+function findMode(arr) {
+    let frequency = {};
+    let maxCount = 0;
+    let mode = null;
 
-//     for (let element of arr) {
-//         if (frequency[element]) {
-//             frequency[element]++;
-//         } else {
-//             frequency[element] = 1;
-//         }
+    for (let element of arr) {
+        if (frequency[element]) {
+            frequency[element]++;
+        } else {
+            frequency[element] = 1;
+        }
 
-//         if (frequency[element] > maxCount) {
-//             maxCount = frequency[element];
-//             mode = element;
-//         }
-//     }
+        if (frequency[element] > maxCount) {
+            maxCount = frequency[element];
+            mode = element;
+        }
+    }
 
-//     return mode;
-// }
+    return mode;
+}
 
-// const output9 = findMode([1, 3, 3, 2, 1, 3, 4])
-// console.log("Most Frequent Element (Mode) in an Array:", output9); 
+const output9 = findMode([1, 3, 3, 2, 1, 3, 4])
+console.log("Most Frequent Element (Mode) in an Array:", output9); 
 
 
 
