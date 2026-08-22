@@ -3,8 +3,9 @@
 function isLeapYear(year) {
     return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
 }
-const output1 = isLeapYear(2000);
-console.log("Leap Year:", output1);
+
+// const output1 = isLeapYear(2000);
+// console.log("Leap Year:", output1);
 
 
 
@@ -31,8 +32,9 @@ function generateFibonacci(n) {
     }
     return result;
 }
-const output2 = generateFibonacci(7);
-console.log("Generate Fibonacci:", output2);
+
+// const output2 = generateFibonacci(7);
+// console.log("Generate Fibonacci:", output2);
 
 
 
@@ -48,8 +50,9 @@ function findGCD(a, b) {
 
     return a;
 }
-const output3 = findGCD(48, 18);
-console.log("The Greatest Common Divisor (GCD):", output3);
+
+// const output3 = findGCD(48, 18);
+// console.log("The Greatest Common Divisor (GCD):", output3);
 
 
 
@@ -71,8 +74,9 @@ function findGCD(a, b) {
 
     return a;
 }
-const output4 =findLCM(12,18)
-console.log("The Least Common Multiple (LCM):", output4); 
+
+// const output4 =findLCM(12,18)
+// console.log("The Least Common Multiple (LCM):", output4); 
 
 
 
@@ -92,8 +96,8 @@ function isPrime(num) {
     return true;
 }
 
-const output5 = isPrime(29);
-console.log("Prime Number:", output5); 
+// const output5 = isPrime(29);
+// console.log("Prime Number:", output5); 
 
 
 
@@ -127,8 +131,8 @@ function mergeSortedArrays(arr1, arr2) {
     return merged;
 }
 
-const output6 = mergeSortedArrays([1, 3, 5], [2, 4, 6])
-console.log("Merge Two Sorted Arrays into One Sorted Array:", output6); 
+// const output6 = mergeSortedArrays([1, 3, 5], [2, 4, 6])
+// console.log("Merge Two Sorted Arrays into One Sorted Array:", output6); 
 
 
 
@@ -147,8 +151,8 @@ function findMedian(nums) {
     }
 }
 
-const output7 = findMedian([7, 1, 3, 4, 9])
-console.log("The Median of an Unsorted Array:", output7); 
+// const output7 = findMedian([7, 1, 3, 4, 9])
+// console.log("The Median of an Unsorted Array:", output7); 
 
 
 
@@ -172,8 +176,8 @@ function findSecondLargest(nums) {
     return secondLargest;
 }
 
-const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
-console.log("The Second Largest Number in an Array:", output8); 
+// const output8 = findSecondLargest([10, 20, 4, 45, 99, 99])
+// console.log("The Second Largest Number in an Array:", output8); 
 
 
 // 09. Find Most Frequent Element (Mode) in an Array
@@ -199,8 +203,8 @@ function findMode(arr) {
     return mode;
 }
 
-const output9 = findMode([1, 3, 3, 2, 1, 3, 4])
-console.log("Most Frequent Element (Mode) in an Array:", output9); 
+// const output9 = findMode([1, 3, 3, 2, 1, 3, 4])
+// console.log("Most Frequent Element (Mode) in an Array:", output9); 
 
 
 
@@ -214,5 +218,5 @@ function naturalSort(arr) {
     });
 }
 
-const output10 = naturalSort([ "file10.txt","file2.txt","file1.txt"])
-console.log("Natural Sorting of Strings with Embedded Numbers:", output10);
+// const output10 = naturalSort([ "file10.txt","file2.txt","file1.txt"])
+// console.log("Natural Sorting of Strings with Embedded Numbers:", output10);
